@@ -1,0 +1,2 @@
+# 2100AT_SetToPSLC
+镁光2100AT设置为pslc
